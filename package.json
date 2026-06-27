@@ -1,0 +1,28 @@
+{
+  "name": "it-asset-portal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "html2pdf.js": "^0.14.0",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.21.0",
+    "mysql2": "^3.22.5",
+    "next": "16.2.7",
+    "qrcode": "^1.5.4",
+    "qrcode.react": "^4.2.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "xlsx": "^0.18.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.2.7"
+  }
+}
